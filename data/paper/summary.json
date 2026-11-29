@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-28T16:48:29Z",
+  "generated_at_utc": "2026-11-29T01:13:04Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 18,
+  "days_running": 19,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -122,34 +122,34 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-04 09:00:00",
-      "last": "2026-11-28 16:00:00"
+      "first": "2026-05-04 18:00:00",
+      "last": "2026-11-29 01:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-04 09:00:00",
-      "last": "2026-11-28 16:00:00"
+      "first": "2026-05-04 18:00:00",
+      "last": "2026-11-29 01:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-04 09:00:00",
-      "last": "2026-11-28 16:00:00"
+      "first": "2026-05-04 18:00:00",
+      "last": "2026-11-29 01:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 269,
+      "bars": 268,
       "last": "2026-11-27"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 269,
+      "bars": 268,
       "last": "2026-11-27"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 269,
+      "bars": 268,
       "last": "2026-11-27"
     }
   },
