@@ -89,8 +89,8 @@ router.get('/', async (_req, res) => {
   let s;
   try { s = JSON.parse(await readFile('summary.json')); } catch (e) { return res.status(404).send(`<h3>Paper data abhi nahi bana</h3><p>${esc(e.message)}</p>`); }
   const ageH = (Date.now() - Date.parse(s.generated_at_utc)) / 3600000;
-  const stale = ageH > 9
-    ? `<div style="background:#ff336622;border:1px solid #ff3366;padding:8px;border-radius:6px;margin:8px 0">⚠ Data ${ageH.toFixed(1)} ghante purana hai. GitHub Actions (paper-trading) check karein.</div>` : '';
+  const stale = ageH > 14
+    ? `<div style="background:#ff336622;border:1px solid #ff3366;padding:8px;border-radius:6px;margin:8px 0">⚠ Data ${ageH.toFixed(1)} ghante purana hai. GitHub schedule kabhi 10-12 ghante late chalta hai; 14 ghante se zyada ho to Actions (paper-trading) check karein.</div>` : '';
   const dataBad = Object.entries(s.data_status || {}).filter(([, v]) => !v.ok).map(([k, v]) => `${esc(k)}: ${esc(v.error)}`);
   const dataWarn = dataBad.length ? `<div style="background:#ffd70022;border:1px solid #ffd700;padding:8px;border-radius:6px;margin:8px 0">⚠ Data source dikkat: ${dataBad.join(' | ')}</div>` : '';
   const rows = Object.entries(s.sleeves).map(([k, v]) =>
