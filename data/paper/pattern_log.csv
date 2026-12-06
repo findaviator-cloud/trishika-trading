@@ -225,3 +225,4 @@ logged_at_utc,instrument,timeframe,formed_at,kind,direction,role,stop,target
 2026-12-05 17:05,BTC,1h,2026-12-05 11:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",46296.4882,39158.17
 2026-12-05 17:05,ETH,1h,2026-12-05 13:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",1440.4471,1213.09
 2026-12-05 17:05,ETH,1h,2026-12-05 13:00:00,FULL_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",1440.4471,1083.65
+2026-12-06 01:37,BTC,1h,2026-12-05 18:00:00,HALF_W,LONG,"info (sirf 4h par test hua, trade nahi)",40442.7395,45937.5
