@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T13:17:15Z",
+  "generated_at_utc": "2026-12-06T22:44:51Z",
   "safety": {
     "researchOnly": true,
     "paperOnly": true,
@@ -8,11 +8,11 @@
     "brokerConnectivityAllowed": false
   },
   "gold_night_card": {
-    "next_entry_utc": "2026-12-06 22:00:00",
-    "next_entry_ist": "2026-12-07 03:30:00",
-    "exit_utc": "2026-12-07 04:00:00",
+    "next_entry_utc": "2026-12-07 22:00:00",
+    "next_entry_ist": "2026-12-08 03:30:00",
+    "exit_utc": "2026-12-08 04:00:00",
     "regime": "HIGH",
-    "avg_daily_range_20d_bp": 247.5,
+    "avg_daily_range_20d_bp": 248.1,
     "typical_abs_move_bp": 37.3,
     "bad_night_5pct_bp": -72.0,
     "suggested_notional_frac": 0.69,
@@ -22,68 +22,67 @@
   "instruments": {
     "XAU": {
       "candle_1h": {
-        "candle_time": "2026-12-06 12:00:00",
-        "open": 3790.4474,
-        "high": 3790.6179,
-        "low": 3790.3905,
-        "close": 3790.4321,
-        "close_position_pct": 18.3,
-        "range_vs_atr": 1.0,
+        "candle_time": "2026-12-06 21:00:00",
+        "open": 3793.5332,
+        "high": 3794.7667,
+        "low": 3790.2598,
+        "close": 3790.5383,
+        "close_position_pct": 6.2,
+        "range_vs_atr": 10.02,
         "shapes": [
-          "shooting_star",
-          "doji"
+          "big_down"
         ],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "candle_4h": {
-        "candle_time": "2026-12-06 08:00:00",
-        "open": 3790.4474,
-        "high": 3790.6179,
-        "low": 3790.3905,
-        "close": 3790.4241,
-        "close_position_pct": 14.8,
-        "range_vs_atr": 0.01,
-        "shapes": [
-          "shooting_star"
-        ],
+        "candle_time": "2026-12-06 16:00:00",
+        "open": 3792.9979,
+        "high": 3793.7038,
+        "low": 3792.9393,
+        "close": 3793.5127,
+        "close_position_pct": 75.0,
+        "range_vs_atr": 0.05,
+        "shapes": [],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "volatility": {
-        "avg_daily_range_20d_bp": 247.5,
+        "avg_daily_range_20d_bp": 248.1,
         "regime": "HIGH",
         "tip": "HIGH = size chhota rakho (raat ki chaal ~2x), LOW = normal"
       },
       "patterns_last_24h_on_4h": [],
       "patterns_last_day_on_1h": [],
-      "open_paper_trades": []
+      "open_paper_trades": [
+        "GOLD_NIGHT|XAU|NIGHT|2026-12-06T22:00"
+      ]
     },
     "BTC": {
       "candle_1h": {
-        "candle_time": "2026-12-06 12:00:00",
-        "open": 44983.77,
-        "high": 47314.31,
-        "low": 44849.57,
-        "close": 46494.4,
-        "close_position_pct": 66.7,
-        "range_vs_atr": 3.72,
+        "candle_time": "2026-12-06 21:00:00",
+        "open": 46786.2,
+        "high": 46801.57,
+        "low": 46479.3,
+        "close": 46526.47,
+        "close_position_pct": 14.6,
+        "range_vs_atr": 0.37,
         "shapes": [
-          "big_up"
+          "bear_marubozu"
         ],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "candle_4h": {
-        "candle_time": "2026-12-06 08:00:00",
-        "open": 44012.56,
-        "high": 45400.0,
-        "low": 43660.78,
-        "close": 44983.76,
-        "close_position_pct": 76.1,
-        "range_vs_atr": 0.68,
+        "candle_time": "2026-12-06 16:00:00",
+        "open": 46416.88,
+        "high": 47014.53,
+        "low": 45938.53,
+        "close": 46689.63,
+        "close_position_pct": 69.8,
+        "range_vs_atr": 0.42,
         "shapes": [],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "volatility": {
-        "avg_daily_range_20d_bp": 709.1,
+        "avg_daily_range_20d_bp": 709.9,
         "regime": "HIGH",
         "tip": "HIGH = size chhota rakho (raat ki chaal ~2x), LOW = normal"
       },
@@ -97,50 +96,38 @@
           "role": "info (sirf 4h par test hua, trade nahi)",
           "stop": 40578.0499,
           "target": 50458.565,
-          "last_close": 46494.4
-        },
-        {
-          "timeframe": "1h",
-          "formed_at": "2026-12-05 18:00:00",
-          "kind": "HALF_W",
-          "direction": "LONG",
-          "role": "info (sirf 4h par test hua, trade nahi)",
-          "stop": 40442.7395,
-          "target": 45937.5,
-          "last_close": 46494.4
+          "last_close": 46526.47
         }
       ],
       "open_paper_trades": []
     },
     "ETH": {
       "candle_1h": {
-        "candle_time": "2026-12-06 12:00:00",
-        "open": 1405.33,
-        "high": 1454.21,
-        "low": 1401.88,
-        "close": 1435.25,
-        "close_position_pct": 63.8,
-        "range_vs_atr": 2.47,
+        "candle_time": "2026-12-06 21:00:00",
+        "open": 1452.12,
+        "high": 1452.27,
+        "low": 1440.0,
+        "close": 1440.74,
+        "close_position_pct": 6.0,
+        "range_vs_atr": 0.51,
         "shapes": [
-          "big_up"
+          "bear_marubozu"
         ],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "candle_4h": {
-        "candle_time": "2026-12-06 08:00:00",
-        "open": 1401.96,
-        "high": 1422.73,
-        "low": 1388.16,
-        "close": 1405.31,
-        "close_position_pct": 49.6,
-        "range_vs_atr": 0.46,
-        "shapes": [
-          "doji"
-        ],
+        "candle_time": "2026-12-06 16:00:00",
+        "open": 1436.38,
+        "high": 1464.74,
+        "low": 1435.11,
+        "close": 1450.72,
+        "close_position_pct": 52.7,
+        "range_vs_atr": 0.4,
+        "shapes": [],
         "note": "big candle ke baad agli candle ki range ~1.3-1.7x rehti hai (direction ka koi signal nahi)"
       },
       "volatility": {
-        "avg_daily_range_20d_bp": 740.2,
+        "avg_daily_range_20d_bp": 743.9,
         "regime": "HIGH",
         "tip": "HIGH = size chhota rakho (raat ki chaal ~2x), LOW = normal"
       },
