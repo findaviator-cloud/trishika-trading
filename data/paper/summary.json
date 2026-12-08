@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T10:49:20Z",
+  "generated_at_utc": "2026-12-08T23:28:26Z",
   "paper_start_date": "2026-11-10",
   "days_running": 28,
   "virtual_capital": 100000.0,
@@ -13,7 +13,7 @@
   "sleeves": {
     "GOLD_NIGHT": {
       "closed": 20,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": -3.93,
       "win_pct": 45.0,
       "t_stat": -0.18,
@@ -81,7 +81,7 @@
     },
     "SHADOW_HALF_M": {
       "closed": 9,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": 235.51,
       "win_pct": 66.7,
       "t_stat": 2.06,
@@ -131,35 +131,35 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 03:00:00",
-      "last": "2026-12-08 10:00:00"
+      "first": "2026-05-14 16:00:00",
+      "last": "2026-12-08 23:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 03:00:00",
-      "last": "2026-12-08 10:00:00"
+      "first": "2026-05-14 16:00:00",
+      "last": "2026-12-08 23:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 03:00:00",
-      "last": "2026-12-08 10:00:00"
+      "first": "2026-05-14 16:00:00",
+      "last": "2026-12-08 23:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-08"
+      "bars": 268,
+      "last": "2026-12-07"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-08"
+      "bars": 268,
+      "last": "2026-12-07"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-08"
+      "bars": 268,
+      "last": "2026-12-07"
     }
   },
   "notes": [
