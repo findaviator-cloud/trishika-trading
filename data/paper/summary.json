@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-08T23:28:26Z",
+  "generated_at_utc": "2026-12-09T11:05:22Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 28,
+  "days_running": 29,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -12,19 +12,19 @@
   },
   "sleeves": {
     "GOLD_NIGHT": {
-      "closed": 20,
-      "open": 1,
-      "avg_net_bp": -3.93,
-      "win_pct": 45.0,
-      "t_stat": -0.18,
-      "profit_factor": 0.89,
+      "closed": 21,
+      "open": 0,
+      "avg_net_bp": -1.5,
+      "win_pct": 47.6,
+      "t_stat": -0.07,
+      "profit_factor": 0.96,
       "worst_trade_bp": -212.7,
       "best_trade_bp": 212.2,
-      "cum_equity_pct": -0.376,
-      "max_drawdown_pct": -1.612,
-      "virtual_equity": 99624.01,
+      "cum_equity_pct": -0.18,
+      "max_drawdown_pct": -1.61,
+      "virtual_equity": 99819.52,
       "shadow": false,
-      "progress_to_100": "20/100",
+      "progress_to_100": "21/100",
       "expected_net_bp_from_backtest": 3.6,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -80,86 +80,86 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_HALF_M": {
-      "closed": 9,
-      "open": 1,
-      "avg_net_bp": 235.51,
-      "win_pct": 66.7,
-      "t_stat": 2.06,
-      "profit_factor": 7.55,
-      "worst_trade_bp": -186.1,
+      "closed": 10,
+      "open": 0,
+      "avg_net_bp": 192.56,
+      "win_pct": 60.0,
+      "t_stat": 1.74,
+      "profit_factor": 4.72,
+      "worst_trade_bp": -194.0,
       "best_trade_bp": 851.4,
-      "cum_equity_pct": 4.124,
+      "cum_equity_pct": 4.029,
       "max_drawdown_pct": -0.225,
-      "virtual_equity": 104124.33,
+      "virtual_equity": 104029.26,
       "shadow": true,
-      "progress_to_100": "9/100",
+      "progress_to_100": "10/100",
       "expected_net_bp_from_backtest": 0.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_INDIA_NIGHT": {
-      "closed": 54,
+      "closed": 57,
       "open": 0,
-      "avg_net_bp": 5.15,
-      "win_pct": 48.1,
-      "t_stat": 0.82,
-      "profit_factor": 1.34,
+      "avg_net_bp": 5.39,
+      "win_pct": 49.1,
+      "t_stat": 0.9,
+      "profit_factor": 1.38,
       "worst_trade_bp": -69.7,
       "best_trade_bp": 127.5,
-      "cum_equity_pct": 2.761,
+      "cum_equity_pct": 3.061,
       "max_drawdown_pct": -3.428,
-      "virtual_equity": 102760.91,
+      "virtual_equity": 103060.84,
       "shadow": true,
-      "progress_to_100": "54/100",
+      "progress_to_100": "57/100",
       "expected_net_bp_from_backtest": 3.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     }
   },
   "equity_portfolio": {
-    "closed": 24,
+    "closed": 25,
     "open": 0,
-    "avg_net_bp": -21.95,
-    "win_pct": 41.7,
-    "t_stat": -1.02,
-    "profit_factor": 0.56,
+    "avg_net_bp": -19.18,
+    "win_pct": 44.0,
+    "t_stat": -0.92,
+    "profit_factor": 0.6,
     "worst_trade_bp": -230.5,
     "best_trade_bp": 212.2,
-    "cum_equity_pct": -0.768,
-    "max_drawdown_pct": -1.612,
-    "virtual_equity": 99232.24
+    "cum_equity_pct": -0.573,
+    "max_drawdown_pct": -1.61,
+    "virtual_equity": 99426.98
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 16:00:00",
-      "last": "2026-12-08 23:00:00"
+      "first": "2026-05-15 04:00:00",
+      "last": "2026-12-09 11:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 16:00:00",
-      "last": "2026-12-08 23:00:00"
+      "first": "2026-05-15 04:00:00",
+      "last": "2026-12-09 11:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-14 16:00:00",
-      "last": "2026-12-08 23:00:00"
+      "first": "2026-05-15 04:00:00",
+      "last": "2026-12-09 11:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 268,
-      "last": "2026-12-07"
+      "bars": 270,
+      "last": "2026-12-09"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 268,
-      "last": "2026-12-07"
+      "bars": 270,
+      "last": "2026-12-09"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 268,
-      "last": "2026-12-07"
+      "bars": 270,
+      "last": "2026-12-09"
     }
   },
   "notes": [
