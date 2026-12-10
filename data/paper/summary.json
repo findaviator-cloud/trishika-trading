@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-09T11:05:22Z",
+  "generated_at_utc": "2026-12-10T02:53:41Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 29,
+  "days_running": 30,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -13,7 +13,7 @@
   "sleeves": {
     "GOLD_NIGHT": {
       "closed": 21,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": -1.5,
       "win_pct": 47.6,
       "t_stat": -0.07,
@@ -30,7 +30,7 @@
     },
     "PAT4H_LONG": {
       "closed": 4,
-      "open": 0,
+      "open": 2,
       "avg_net_bp": -112.02,
       "win_pct": 25.0,
       "t_stat": -2.21,
@@ -80,19 +80,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_HALF_M": {
-      "closed": 10,
+      "closed": 11,
       "open": 0,
-      "avg_net_bp": 192.56,
-      "win_pct": 60.0,
-      "t_stat": 1.74,
-      "profit_factor": 4.72,
+      "avg_net_bp": 164.57,
+      "win_pct": 54.5,
+      "t_stat": 1.58,
+      "profit_factor": 3.86,
       "worst_trade_bp": -194.0,
       "best_trade_bp": 851.4,
-      "cum_equity_pct": 4.029,
-      "max_drawdown_pct": -0.225,
-      "virtual_equity": 104029.26,
+      "cum_equity_pct": 3.502,
+      "max_drawdown_pct": -0.597,
+      "virtual_equity": 103502.25,
       "shadow": true,
-      "progress_to_100": "10/100",
+      "progress_to_100": "11/100",
       "expected_net_bp_from_backtest": 0.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -131,34 +131,34 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-15 04:00:00",
-      "last": "2026-12-09 11:00:00"
+      "first": "2026-05-15 19:00:00",
+      "last": "2026-12-10 02:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-15 04:00:00",
-      "last": "2026-12-09 11:00:00"
+      "first": "2026-05-15 19:00:00",
+      "last": "2026-12-10 02:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-15 04:00:00",
-      "last": "2026-12-09 11:00:00"
+      "first": "2026-05-15 19:00:00",
+      "last": "2026-12-10 02:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 270,
+      "bars": 269,
       "last": "2026-12-09"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 270,
+      "bars": 269,
       "last": "2026-12-09"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 270,
+      "bars": 269,
       "last": "2026-12-09"
     }
   },

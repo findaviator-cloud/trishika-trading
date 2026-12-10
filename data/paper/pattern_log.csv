@@ -253,3 +253,22 @@ logged_at_utc,instrument,timeframe,formed_at,kind,direction,role,stop,target
 2026-12-09 11:05,BTC,1h,2026-12-09 08:00:00,FULL_N,LONG,"info (sirf 4h par test hua, trade nahi)",46418.8568,50466.68
 2026-12-09 11:05,ETH,1h,2026-12-09 08:00:00,HALF_W,LONG,"info (sirf 4h par test hua, trade nahi)",1398.8242,1448.23
 2026-12-09 11:05,ETH,1h,2026-12-09 03:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",1452.0563,1388.03
+2026-12-10 02:53,XAU,4h,2026-12-10 00:00:00,HALF_W,LONG,info (edge nahi mila),3710.8213,3816.7939
+2026-12-10 02:53,XAU,4h,2026-12-10 00:00:00,FULL_W,LONG,TRADED long,3710.8213,3904.9326
+2026-12-10 02:53,XAU,4h,2026-12-10 00:00:00,FULL_N,LONG,TRADED long,3727.47,4016.212
+2026-12-10 02:53,XAU,4h,2026-12-09 20:00:00,HALF_M,SHORT,shadow short,3831.6838,3736.9796
+2026-12-10 02:53,XAU,4h,2026-12-09 16:00:00,HALF_N,LONG,info (edge nahi mila),3729.8366,3929.5445
+2026-12-10 02:53,XAU,1h,2026-12-09 21:00:00,FULL_W,LONG,"info (sirf 4h par test hua, trade nahi)",3744.732,3845.6223
+2026-12-10 02:53,XAU,1h,2026-12-09 16:00:00,FULL_W,LONG,"info (sirf 4h par test hua, trade nahi)",3743.6022,3838.348
+2026-12-10 02:53,XAU,1h,2026-12-09 15:00:00,FULL_N,LONG,"info (sirf 4h par test hua, trade nahi)",3746.2341,3832.7177
+2026-12-10 02:53,BTC,1h,2026-12-10 02:00:00,HALF_M,SHORT,"info (sirf 4h par test hua, trade nahi)",51286.5606,49123.0
+2026-12-10 02:53,BTC,1h,2026-12-10 02:00:00,FULL_M,SHORT,"info (sirf 4h par test hua, trade nahi)",51286.5606,47374.82
+2026-12-10 02:53,BTC,1h,2026-12-10 02:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",50828.4406,48664.88
+2026-12-10 02:53,BTC,1h,2026-12-10 02:00:00,FULL_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",50828.4406,47145.76
+2026-12-10 02:53,BTC,1h,2026-12-10 00:00:00,HALF_W,LONG,"info (sirf 4h par test hua, trade nahi)",48943.9726,51100.24
+2026-12-10 02:53,BTC,1h,2026-12-09 13:00:00,FULL_N,LONG,"info (sirf 4h par test hua, trade nahi)",45916.9884,52684.35
+2026-12-10 02:53,ETH,4h,2026-12-09 16:00:00,HALF_N,LONG,info (edge nahi mila),1390.912,1677.8
+2026-12-10 02:53,ETH,4h,2026-12-09 16:00:00,FULL_N,LONG,TRADED long,1390.912,1793.5
+2026-12-10 02:53,ETH,1h,2026-12-10 02:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",1521.8263,1438.65
+2026-12-10 02:53,ETH,1h,2026-12-09 20:00:00,HALF_W,LONG,"info (sirf 4h par test hua, trade nahi)",1458.6395,1541.74
+2026-12-10 02:53,ETH,1h,2026-12-09 13:00:00,FULL_W,LONG,"info (sirf 4h par test hua, trade nahi)",1398.3853,1491.635
