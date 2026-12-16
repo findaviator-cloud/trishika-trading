@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T03:40:13Z",
+  "generated_at_utc": "2026-12-16T15:18:18Z",
   "paper_start_date": "2026-11-10",
   "days_running": 36,
   "virtual_capital": 100000.0,
@@ -12,19 +12,19 @@
   },
   "sleeves": {
     "GOLD_NIGHT": {
-      "closed": 25,
-      "open": 1,
-      "avg_net_bp": -10.48,
-      "win_pct": 44.0,
-      "t_stat": -0.54,
-      "profit_factor": 0.75,
+      "closed": 26,
+      "open": 0,
+      "avg_net_bp": -11.53,
+      "win_pct": 42.3,
+      "t_stat": -0.62,
+      "profit_factor": 0.72,
       "worst_trade_bp": -212.7,
       "best_trade_bp": 212.2,
-      "cum_equity_pct": -1.12,
-      "max_drawdown_pct": -2.004,
-      "virtual_equity": 98880.44,
+      "cum_equity_pct": -1.269,
+      "max_drawdown_pct": -2.002,
+      "virtual_equity": 98731.09,
       "shadow": false,
-      "progress_to_100": "25/100",
+      "progress_to_100": "26/100",
       "expected_net_bp_from_backtest": 3.6,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -81,7 +81,7 @@
     },
     "SHADOW_HALF_M": {
       "closed": 12,
-      "open": 0,
+      "open": 2,
       "avg_net_bp": 163.6,
       "win_pct": 58.3,
       "t_stat": 1.72,
@@ -97,69 +97,69 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_INDIA_NIGHT": {
-      "closed": 69,
+      "closed": 72,
       "open": 0,
-      "avg_net_bp": 0.49,
-      "win_pct": 47.8,
-      "t_stat": 0.09,
-      "profit_factor": 1.03,
-      "worst_trade_bp": -103.2,
+      "avg_net_bp": 1.31,
+      "win_pct": 48.6,
+      "t_stat": 0.25,
+      "profit_factor": 1.08,
+      "worst_trade_bp": -69.7,
       "best_trade_bp": 127.5,
-      "cum_equity_pct": 0.265,
+      "cum_equity_pct": 0.882,
       "max_drawdown_pct": -3.428,
-      "virtual_equity": 100265.47,
+      "virtual_equity": 100881.72,
       "shadow": true,
-      "progress_to_100": "69/100",
+      "progress_to_100": "72/100",
       "expected_net_bp_from_backtest": 3.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     }
   },
   "equity_portfolio": {
-    "closed": 31,
+    "closed": 32,
     "open": 0,
-    "avg_net_bp": -40.36,
-    "win_pct": 38.7,
-    "t_stat": -1.93,
+    "avg_net_bp": -40.28,
+    "win_pct": 37.5,
+    "t_stat": -1.99,
     "profit_factor": 0.38,
     "worst_trade_bp": -305.6,
     "best_trade_bp": 212.2,
-    "cum_equity_pct": -2.065,
-    "max_drawdown_pct": -2.94,
-    "virtual_equity": 97935.49
+    "cum_equity_pct": -2.212,
+    "max_drawdown_pct": -2.938,
+    "virtual_equity": 97787.56
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-21 20:00:00",
-      "last": "2026-12-16 03:00:00"
+      "first": "2026-05-22 08:00:00",
+      "last": "2026-12-16 15:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-21 20:00:00",
-      "last": "2026-12-16 03:00:00"
+      "first": "2026-05-22 08:00:00",
+      "last": "2026-12-16 15:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-21 20:00:00",
-      "last": "2026-12-16 03:00:00"
+      "first": "2026-05-22 08:00:00",
+      "last": "2026-12-16 15:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 270,
+      "bars": 271,
       "last": "2026-12-16"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 270,
+      "bars": 271,
       "last": "2026-12-16"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 269,
-      "last": "2026-12-14"
+      "bars": 271,
+      "last": "2026-12-16"
     }
   },
   "notes": [
