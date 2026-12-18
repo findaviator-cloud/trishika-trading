@@ -363,3 +363,5 @@ logged_at_utc,instrument,timeframe,formed_at,kind,direction,role,stop,target
 2026-12-18 05:05,ETH,1h,2026-12-18 00:00:00,HALF_W,LONG,"info (sirf 4h par test hua, trade nahi)",1425.5422,1508.54
 2026-12-18 14:56,XAU,4h,2026-12-18 12:00:00,HALF_M,SHORT,shadow short,3733.1672,3613.8918
 2026-12-18 14:56,BTC,4h,2026-12-18 12:00:00,HALF_M,SHORT,shadow short,46761.438,42507.0
+2026-12-18 20:28,ETH,4h,2026-12-18 16:00:00,HALF_N,LONG,info (edge nahi mila),1404.9679,1619.07
+2026-12-18 20:28,ETH,1h,2026-12-18 15:00:00,HALF_M,SHORT,"info (sirf 4h par test hua, trade nahi)",1492.8293,1415.08
