@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T11:23:47Z",
+  "generated_at_utc": "2026-12-22T19:11:50Z",
   "paper_start_date": "2026-11-10",
   "days_running": 42,
   "virtual_capital": 100000.0,
@@ -46,19 +46,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_FULL_IN": {
-      "closed": 18,
-      "open": 1,
-      "avg_net_bp": 25.4,
-      "win_pct": 44.4,
-      "t_stat": 0.25,
-      "profit_factor": 1.17,
+      "closed": 19,
+      "open": 0,
+      "avg_net_bp": 28.23,
+      "win_pct": 47.4,
+      "t_stat": 0.3,
+      "profit_factor": 1.2,
       "worst_trade_bp": -708.4,
       "best_trade_bp": 1004.3,
-      "cum_equity_pct": -0.033,
+      "cum_equity_pct": 0.165,
       "max_drawdown_pct": -1.225,
-      "virtual_equity": 99966.72,
+      "virtual_equity": 100165.35,
       "shadow": true,
-      "progress_to_100": "18/100",
+      "progress_to_100": "19/100",
       "expected_net_bp_from_backtest": 22.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -131,35 +131,35 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 04:00:00",
-      "last": "2026-12-22 11:00:00"
+      "first": "2026-05-28 12:00:00",
+      "last": "2026-12-22 19:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 04:00:00",
-      "last": "2026-12-22 11:00:00"
+      "first": "2026-05-28 12:00:00",
+      "last": "2026-12-22 19:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 04:00:00",
-      "last": "2026-12-22 11:00:00"
+      "first": "2026-05-28 12:00:00",
+      "last": "2026-12-22 19:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 271,
-      "last": "2026-12-22"
+      "bars": 269,
+      "last": "2026-12-21"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 271,
-      "last": "2026-12-22"
+      "bars": 269,
+      "last": "2026-12-21"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 271,
-      "last": "2026-12-22"
+      "bars": 269,
+      "last": "2026-12-21"
     }
   },
   "notes": [
