@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-21T17:50:29Z",
+  "generated_at_utc": "2026-12-22T02:03:25Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 41,
+  "days_running": 42,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -13,7 +13,7 @@
   "sleeves": {
     "GOLD_NIGHT": {
       "closed": 29,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": -9.76,
       "win_pct": 44.8,
       "t_stat": -0.58,
@@ -47,7 +47,7 @@
     },
     "SHADOW_FULL_IN": {
       "closed": 18,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": 25.4,
       "win_pct": 44.4,
       "t_stat": 0.25,
@@ -131,35 +131,35 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-27 10:00:00",
-      "last": "2026-12-21 17:00:00"
+      "first": "2026-05-27 19:00:00",
+      "last": "2026-12-22 02:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-27 10:00:00",
-      "last": "2026-12-21 17:00:00"
+      "first": "2026-05-27 19:00:00",
+      "last": "2026-12-22 02:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-27 10:00:00",
-      "last": "2026-12-21 17:00:00"
+      "first": "2026-05-27 19:00:00",
+      "last": "2026-12-22 02:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-21"
+      "bars": 269,
+      "last": "2026-12-18"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-21"
+      "bars": 269,
+      "last": "2026-12-18"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-21"
+      "bars": 269,
+      "last": "2026-12-18"
     }
   },
   "notes": [
