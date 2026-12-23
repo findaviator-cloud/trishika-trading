@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-22T19:11:50Z",
+  "generated_at_utc": "2026-12-23T00:22:47Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 42,
+  "days_running": 43,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -13,7 +13,7 @@
   "sleeves": {
     "GOLD_NIGHT": {
       "closed": 30,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": -10.21,
       "win_pct": 43.3,
       "t_stat": -0.63,
@@ -30,7 +30,7 @@
     },
     "PAT4H_LONG": {
       "closed": 8,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": -86.51,
       "win_pct": 25.0,
       "t_stat": -1.26,
@@ -63,19 +63,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_FULL_M": {
-      "closed": 13,
-      "open": 1,
-      "avg_net_bp": 137.6,
-      "win_pct": 69.2,
-      "t_stat": 1.4,
-      "profit_factor": 3.07,
+      "closed": 14,
+      "open": 0,
+      "avg_net_bp": 130.57,
+      "win_pct": 71.4,
+      "t_stat": 1.43,
+      "profit_factor": 3.12,
       "worst_trade_bp": -562.6,
       "best_trade_bp": 885.4,
-      "cum_equity_pct": 1.123,
+      "cum_equity_pct": 1.183,
       "max_drawdown_pct": -0.549,
-      "virtual_equity": 101123.07,
+      "virtual_equity": 101183.04,
       "shadow": true,
-      "progress_to_100": "13/100",
+      "progress_to_100": "14/100",
       "expected_net_bp_from_backtest": 0.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -131,20 +131,20 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 12:00:00",
-      "last": "2026-12-22 19:00:00"
+      "first": "2026-05-28 17:00:00",
+      "last": "2026-12-23 00:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 12:00:00",
-      "last": "2026-12-22 19:00:00"
+      "first": "2026-05-28 17:00:00",
+      "last": "2026-12-23 00:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-28 12:00:00",
-      "last": "2026-12-22 19:00:00"
+      "first": "2026-05-28 17:00:00",
+      "last": "2026-12-23 00:00:00"
     },
     "NIFTY50": {
       "ok": true,
