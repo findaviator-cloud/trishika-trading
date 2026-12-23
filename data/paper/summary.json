@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T11:22:27Z",
+  "generated_at_utc": "2026-12-23T18:56:38Z",
   "paper_start_date": "2026-11-10",
   "days_running": 43,
   "virtual_capital": 100000.0,
@@ -29,19 +29,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "PAT4H_LONG": {
-      "closed": 8,
-      "open": 1,
-      "avg_net_bp": -86.51,
-      "win_pct": 25.0,
-      "t_stat": -1.26,
-      "profit_factor": 0.32,
+      "closed": 9,
+      "open": 0,
+      "avg_net_bp": -109.16,
+      "win_pct": 22.2,
+      "t_stat": -1.69,
+      "profit_factor": 0.25,
       "worst_trade_bp": -305.6,
       "best_trade_bp": 307.2,
-      "cum_equity_pct": -0.754,
+      "cum_equity_pct": -0.908,
       "max_drawdown_pct": -0.875,
-      "virtual_equity": 99245.6,
+      "virtual_equity": 99091.67,
       "shadow": false,
-      "progress_to_100": "8/100",
+      "progress_to_100": "9/100",
       "expected_net_bp_from_backtest": 20.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -81,7 +81,7 @@
     },
     "SHADOW_HALF_M": {
       "closed": 16,
-      "open": 0,
+      "open": 1,
       "avg_net_bp": 104.81,
       "win_pct": 56.2,
       "t_stat": 1.27,
@@ -115,51 +115,51 @@
     }
   },
   "equity_portfolio": {
-    "closed": 39,
+    "closed": 40,
     "open": 0,
-    "avg_net_bp": -25.9,
-    "win_pct": 38.5,
-    "t_stat": -1.37,
-    "profit_factor": 0.53,
+    "avg_net_bp": -32.51,
+    "win_pct": 37.5,
+    "t_stat": -1.66,
+    "profit_factor": 0.47,
     "worst_trade_bp": -305.6,
     "best_trade_bp": 307.2,
-    "cum_equity_pct": -2.113,
+    "cum_equity_pct": -2.265,
     "max_drawdown_pct": -2.972,
-    "virtual_equity": 97886.8
+    "virtual_equity": 97734.98
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-29 04:00:00",
-      "last": "2026-12-23 11:00:00"
+      "first": "2026-05-29 11:00:00",
+      "last": "2026-12-23 18:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-29 04:00:00",
-      "last": "2026-12-23 11:00:00"
+      "first": "2026-05-29 11:00:00",
+      "last": "2026-12-23 18:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-05-29 04:00:00",
-      "last": "2026-12-23 11:00:00"
+      "first": "2026-05-29 11:00:00",
+      "last": "2026-12-23 18:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-23"
+      "bars": 268,
+      "last": "2026-12-21"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-23"
+      "bars": 268,
+      "last": "2026-12-21"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 270,
-      "last": "2026-12-23"
+      "bars": 268,
+      "last": "2026-12-21"
     }
   },
   "notes": [
