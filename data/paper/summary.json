@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T05:30:31Z",
+  "generated_at_utc": "2026-12-27T15:16:09Z",
   "paper_start_date": "2026-11-10",
   "days_running": 47,
   "virtual_capital": 100000.0,
@@ -20,9 +20,9 @@
       "profit_factor": 0.75,
       "worst_trade_bp": -212.7,
       "best_trade_bp": 212.2,
-      "cum_equity_pct": -1.227,
-      "max_drawdown_pct": -2.034,
-      "virtual_equity": 98773.38,
+      "cum_equity_pct": -1.225,
+      "max_drawdown_pct": -2.032,
+      "virtual_equity": 98774.81,
       "shadow": false,
       "progress_to_100": "33/100",
       "expected_net_bp_from_backtest": 3.6,
@@ -123,28 +123,28 @@
     "profit_factor": 0.43,
     "worst_trade_bp": -305.6,
     "best_trade_bp": 307.2,
-    "cum_equity_pct": -2.258,
-    "max_drawdown_pct": -2.97,
-    "virtual_equity": 97742.49
+    "cum_equity_pct": -2.256,
+    "max_drawdown_pct": -2.968,
+    "virtual_equity": 97743.9
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 22:00:00",
-      "last": "2026-12-27 05:00:00"
+      "first": "2026-06-02 08:00:00",
+      "last": "2026-12-27 15:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 22:00:00",
-      "last": "2026-12-27 05:00:00"
+      "first": "2026-06-02 08:00:00",
+      "last": "2026-12-27 15:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 22:00:00",
-      "last": "2026-12-27 05:00:00"
+      "first": "2026-06-02 08:00:00",
+      "last": "2026-12-27 15:00:00"
     },
     "NIFTY50": {
       "ok": true,
