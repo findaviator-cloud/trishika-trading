@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T23:36:54Z",
+  "generated_at_utc": "2026-12-27T05:30:31Z",
   "paper_start_date": "2026-11-10",
-  "days_running": 46,
+  "days_running": 47,
   "virtual_capital": 100000.0,
   "safety": {
     "researchOnly": true,
@@ -80,19 +80,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "SHADOW_HALF_M": {
-      "closed": 18,
-      "open": 1,
-      "avg_net_bp": 54.2,
-      "win_pct": 50.0,
-      "t_stat": 0.67,
-      "profit_factor": 1.53,
+      "closed": 19,
+      "open": 0,
+      "avg_net_bp": 47.02,
+      "win_pct": 47.4,
+      "t_stat": 0.61,
+      "profit_factor": 1.46,
       "worst_trade_bp": -508.0,
       "best_trade_bp": 851.4,
-      "cum_equity_pct": 2.927,
-      "max_drawdown_pct": -1.315,
-      "virtual_equity": 102926.9,
+      "cum_equity_pct": 2.827,
+      "max_drawdown_pct": -1.411,
+      "virtual_equity": 102826.96,
       "shadow": true,
-      "progress_to_100": "18/100",
+      "progress_to_100": "19/100",
       "expected_net_bp_from_backtest": 0.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -131,20 +131,20 @@
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 16:00:00",
-      "last": "2026-12-26 23:00:00"
+      "first": "2026-06-01 22:00:00",
+      "last": "2026-12-27 05:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 16:00:00",
-      "last": "2026-12-26 23:00:00"
+      "first": "2026-06-01 22:00:00",
+      "last": "2026-12-27 05:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-01 16:00:00",
-      "last": "2026-12-26 23:00:00"
+      "first": "2026-06-01 22:00:00",
+      "last": "2026-12-27 05:00:00"
     },
     "NIFTY50": {
       "ok": true,
