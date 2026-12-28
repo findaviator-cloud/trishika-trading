@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T06:03:10Z",
+  "generated_at_utc": "2026-12-28T18:54:23Z",
   "paper_start_date": "2026-11-10",
   "days_running": 48,
   "virtual_capital": 100000.0,
@@ -20,9 +20,9 @@
       "profit_factor": 0.68,
       "worst_trade_bp": -212.7,
       "best_trade_bp": 212.2,
-      "cum_equity_pct": -1.74,
-      "max_drawdown_pct": -2.334,
-      "virtual_equity": 98259.9,
+      "cum_equity_pct": -1.738,
+      "max_drawdown_pct": -2.331,
+      "virtual_equity": 98261.72,
       "shadow": false,
       "progress_to_100": "34/100",
       "expected_net_bp_from_backtest": 3.6,
@@ -64,7 +64,7 @@
     },
     "SHADOW_FULL_M": {
       "closed": 14,
-      "open": 1,
+      "open": 2,
       "avg_net_bp": 130.57,
       "win_pct": 71.4,
       "t_stat": 1.43,
@@ -123,43 +123,43 @@
     "profit_factor": 0.41,
     "worst_trade_bp": -305.6,
     "best_trade_bp": 307.2,
-    "cum_equity_pct": -2.766,
-    "max_drawdown_pct": -3.353,
-    "virtual_equity": 97234.36
+    "cum_equity_pct": -2.764,
+    "max_drawdown_pct": -3.351,
+    "virtual_equity": 97236.17
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-02 23:00:00",
-      "last": "2026-12-28 06:00:00"
+      "first": "2026-06-03 11:00:00",
+      "last": "2026-12-28 18:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-02 23:00:00",
-      "last": "2026-12-28 06:00:00"
+      "first": "2026-06-03 11:00:00",
+      "last": "2026-12-28 18:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-02 23:00:00",
-      "last": "2026-12-28 06:00:00"
+      "first": "2026-06-03 11:00:00",
+      "last": "2026-12-28 18:00:00"
     },
     "NIFTY50": {
       "ok": true,
-      "bars": 269,
-      "last": "2026-12-28"
+      "bars": 268,
+      "last": "2026-12-24"
     },
     "BANKNIFTY": {
       "ok": true,
-      "bars": 269,
-      "last": "2026-12-28"
+      "bars": 268,
+      "last": "2026-12-24"
     },
     "SENSEX": {
       "ok": true,
-      "bars": 269,
-      "last": "2026-12-28"
+      "bars": 268,
+      "last": "2026-12-24"
     }
   },
   "notes": [
