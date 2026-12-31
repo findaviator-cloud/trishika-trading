@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T06:02:20Z",
+  "generated_at_utc": "2026-12-31T16:18:08Z",
   "paper_start_date": "2026-11-10",
   "days_running": 51,
   "virtual_capital": 100000.0,
@@ -29,19 +29,19 @@
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
     "PAT4H_LONG": {
-      "closed": 11,
-      "open": 2,
-      "avg_net_bp": -116.15,
-      "win_pct": 27.3,
-      "t_stat": -2.06,
-      "profit_factor": 0.21,
+      "closed": 13,
+      "open": 0,
+      "avg_net_bp": -98.46,
+      "win_pct": 30.8,
+      "t_stat": -1.98,
+      "profit_factor": 0.24,
       "worst_trade_bp": -305.6,
       "best_trade_bp": 307.2,
-      "cum_equity_pct": -1.044,
-      "max_drawdown_pct": -0.963,
-      "virtual_equity": 98956.3,
+      "cum_equity_pct": -1.047,
+      "max_drawdown_pct": -1.04,
+      "virtual_equity": 98953.18,
       "shadow": false,
-      "progress_to_100": "11/100",
+      "progress_to_100": "13/100",
       "expected_net_bp_from_backtest": 20.0,
       "flag": "ABHI KAM TRADES (kam se kam 100 chahiye)"
     },
@@ -115,36 +115,36 @@
     }
   },
   "equity_portfolio": {
-    "closed": 48,
+    "closed": 50,
     "open": 0,
-    "avg_net_bp": -31.36,
-    "win_pct": 43.8,
-    "t_stat": -1.76,
-    "profit_factor": 0.48,
+    "avg_net_bp": -30.15,
+    "win_pct": 44.0,
+    "t_stat": -1.74,
+    "profit_factor": 0.49,
     "worst_trade_bp": -305.6,
     "best_trade_bp": 307.2,
-    "cum_equity_pct": -2.039,
+    "cum_equity_pct": -2.042,
     "max_drawdown_pct": -3.345,
-    "virtual_equity": 97960.92
+    "virtual_equity": 97957.82
   },
   "data_status": {
     "XAU": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-05 23:00:00",
-      "last": "2026-12-31 06:00:00"
+      "first": "2026-06-06 09:00:00",
+      "last": "2026-12-31 16:00:00"
     },
     "BTC": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-05 23:00:00",
-      "last": "2026-12-31 06:00:00"
+      "first": "2026-06-06 09:00:00",
+      "last": "2026-12-31 16:00:00"
     },
     "ETH": {
       "ok": true,
       "bars": 5000,
-      "first": "2026-06-05 23:00:00",
-      "last": "2026-12-31 06:00:00"
+      "first": "2026-06-06 09:00:00",
+      "last": "2026-12-31 16:00:00"
     },
     "NIFTY50": {
       "ok": true,
