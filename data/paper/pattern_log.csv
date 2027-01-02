@@ -513,3 +513,4 @@ logged_at_utc,instrument,timeframe,formed_at,kind,direction,role,stop,target
 2027-01-01 22:10,ETH,1h,2027-01-01 17:00:00,HALF_N,LONG,"info (sirf 4h par test hua, trade nahi)",1594.948,1647.74
 2027-01-01 22:10,ETH,1h,2027-01-01 15:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",1630.2163,1544.68
 2027-01-02 05:53,ETH,4h,2027-01-02 00:00:00,HALF_W,LONG,info (edge nahi mila),1516.5632,1659.9
+2027-01-02 15:15,BTC,1h,2027-01-02 15:00:00,HALF_IN,SHORT,"info (sirf 4h par test hua, trade nahi)",47497.1138,44954.29
